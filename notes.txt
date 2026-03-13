@@ -1,3 +1,4 @@
 This is Git Skill Experiment 1.
 Learning Git version control.
-Feature update added.
+Feature update
+Bug fix
